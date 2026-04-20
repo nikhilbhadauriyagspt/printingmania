@@ -40,7 +40,7 @@ export default function Footer() {
 
   return (
     <footer className="w-full relative font-['Rubik'] mt-20 overflow-hidden" style={{ background: 'linear-gradient(135deg, rgb(30, 58, 138) 0%, rgb(29, 78, 216) 50%, rgb(37, 99, 235) 100%)' }}>
-      
+
       {/* DECORATIVE ELEMENTS */}
       <div className="absolute top-0 left-0 w-full h-1 bg-white/10" />
       <div className="absolute -top-24 -left-24 w-96 h-96 bg-white/5 rounded-full blur-3xl pointer-events-none" />
@@ -54,9 +54,9 @@ export default function Footer() {
             <p className="text-blue-100/70 text-sm md:text-base">Get the latest updates on new products and upcoming sales delivered to your inbox.</p>
           </div>
           <form onSubmit={handleSubscribe} className="w-full lg:max-w-md flex items-stretch gap-2 bg-white/10 p-1.5 rounded-2xl border border-white/20 backdrop-blur-sm">
-            <input 
-              type="email" 
-              placeholder="Your email address" 
+            <input
+              type="email"
+              placeholder="Your email address"
               className="flex-1 bg-transparent px-4 py-3 text-white placeholder:text-blue-100/50 outline-none text-sm font-medium"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
@@ -72,7 +72,7 @@ export default function Footer() {
       {/* MAIN FOOTER CONTENT */}
       <div className="max-w-[1400px] mx-auto px-4 md:px-10 py-16">
         <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-12">
-          
+
           {/* COLUMN 1: BRANDING */}
           <div className="space-y-8 lg:col-span-1 md:col-span-3 lg:text-left text-center">
             <Link to="/" className="inline-block">
@@ -153,7 +153,8 @@ export default function Footer() {
                 </div>
                 <div>
                   <p className="text-[10px] text-blue-200/50 uppercase font-bold tracking-widest mb-1">Headquarters</p>
-                  <p className="text-white text-sm font-medium">Ashburn, VA, USA</p>
+                  <p className="text-white text-sm font-medium">44110 Ashburn Village Blvd,
+                    Ashburn, VA 20147, USA</p>
                 </div>
               </div>
             </div>
@@ -166,7 +167,8 @@ export default function Footer() {
         <div className="max-w-[1400px] mx-auto px-4 md:px-10 flex flex-col md:flex-row items-center justify-between gap-8">
           <div className="text-center md:text-left">
             <p className="text-[13px] text-blue-100/60 leading-relaxed mb-1">© 2026 Printingmania Inc. All Rights Reserved.</p>
-            <p className="text-[11px] text-blue-100/40 font-medium">Informational only. No software installation or distribution.</p>
+            <p className="text-[15px] text-blue-100/40 font-medium"><b className='text-white/70'>Disclaimer</b> - For Informational only. No software installation or distribution.
+            </p>
           </div>
 
           <div className="flex items-center gap-8">
